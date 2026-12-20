@@ -1,4 +1,4 @@
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { MAX as MAX_UUID, NIL as NIL_UUID } from "uuid";
 import { describe, expect, test } from "vitest";
 
@@ -138,8 +138,8 @@ describe("ifc guid", () => {
     );
   });
 
-  test("fast check", () => {
-    fc.assert(
+  test("fast check", async () => {
+    await fc.assert(
       fc.property(fc.uuid(), (uuid) => {
         expect(fromIfcGuid(toIfcGuid(uuid))).toEqual(uuid);
       }),
