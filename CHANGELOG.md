@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.6](https://github.com/phi-ag/ifc-guid/compare/v1.1.5...v1.1.6) (2026-12-25)
+
+
+### Miscellaneous Chores
+
+* **deps:** update codecov/codecov-action digest to 84b9289 ([e57a578](https://github.com/phi-ag/ifc-guid/commit/e57a578c8e0d98d03c300404283f25233bc941a0))
+* **deps:** update dependency typescript-eslint to v8.77.0 ([d57fbd6](https://github.com/phi-ag/ifc-guid/commit/d57fbd65ae9f3a4efde2373af63d86fbfd20c925))
+
 ## [1.1.5](https://github.com/phi-ag/ifc-guid/compare/v1.1.4...v1.1.5) (2026-12-23)
 
 
