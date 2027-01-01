@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.1.6](https://github.com/phi-ag/ifc-guid/compare/v1.1.5...v1.1.6) (2027-01-01)
+
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([360c79a](https://github.com/phi-ag/ifc-guid/commit/360c79a7281a719d36b8473d1c4ed85842d1bcf6))
+* **deps:** update codecov/codecov-action digest to 84b9289 ([e57a578](https://github.com/phi-ag/ifc-guid/commit/e57a578c8e0d98d03c300404283f25233bc941a0))
+* **deps:** update dependency typescript-eslint to v8.77.0 ([d57fbd6](https://github.com/phi-ag/ifc-guid/commit/d57fbd65ae9f3a4efde2373af63d86fbfd20c925))
+* **deps:** update dependency typescript-eslint to v8.79.0 ([b345bcd](https://github.com/phi-ag/ifc-guid/commit/b345bcd53e80897614cc1c54235575bfb5fabaee))
+* **deps:** update dependency vite to v8.4.6 ([11e54a2](https://github.com/phi-ag/ifc-guid/commit/11e54a2a948a38e5d345242ef600932a47c1d92e))
+* **deps:** update pnpm to v12.31.0 ([15f61b9](https://github.com/phi-ag/ifc-guid/commit/15f61b970ae27db6e2265f88731978aeb585a608))
+
 ## [1.1.5](https://github.com/phi-ag/ifc-guid/compare/v1.1.4...v1.1.5) (2026-12-23)
 
 
